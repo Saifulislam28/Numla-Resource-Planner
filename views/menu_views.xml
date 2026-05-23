@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+<record id="action_numla_resource_planner" model="ir.actions.act_url">
+    <field name="name">AI Resource Planner</field>
+    <field name="url">/resource_planner</field>
+    <field name="target">self</field>
+</record>
+
+
+<menuitem id="menu_numla_planner_root" name="Resource Planner" sequence="10"/>
+<menuitem id="menu_numla_planner_dashboard" 
+          name="Utilization Board" 
+          parent="menu_numla_planner_root" 
+          action="action_numla_resource_planner"/>
+
+</odoo>

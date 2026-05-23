@@ -1,0 +1,6 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_hr_employee_planner,hr.employee.planner,model_hr_employee,base.group_user,1,1,1,1
+access_project_task_planner,project.task.planner,model_project_task,base.group_user,1,1,1,1
+
+
+

@@ -1,0 +1,15 @@
+<odoo>
+    <template id="resource_planner_template">
+        <t t-call="web.layout">
+
+            <div id="root"></div>
+
+            <link rel="stylesheet"
+                href="/numla_resource_planner/static/dist/assets/index-CTsV4VfC.css"/>
+
+            <script type="module" defer="defer"
+            src="/numla_resource_planner/static/dist/assets/index-Cr0ybXEb.js"></script>
+
+        </t>
+    </template>
+</odoo>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="view_employee_form_inherit_resource" model="ir.ui.view">
+        <field name="name">hr.employee.form.inherit.resource</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="arch" type="xml">
+       <xpath expr="//field[@name='department_id']" position="after">
+            <field name="current_workload" widget="progressbar" readonly="1"/>
+            <field name="skill_ids" 
+           widget="many2many_tags" 
+           options="{'no_create_edit': True}" 
+           readonly="0" 
+           placeholder="Add Skills..."/>
+        </xpath>
+        </field>
+    </record>
+</odoo>
